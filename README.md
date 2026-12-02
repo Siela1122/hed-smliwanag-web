@@ -44,13 +44,6 @@
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=hed-smliwanag-web&theme=tokyonight&hide_border=true" height="150"/>
 
 </div>
-
----
-
-## 🎯 Fun Fact
-
-> I code, learn, and build projects every day 🚀
-
 ---
 
 <div align="center">
